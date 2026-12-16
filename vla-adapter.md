@@ -2,6 +2,8 @@
 
 **Scope:** Engineering and evaluation with the upstream model, not a new model architecture or an RL experiment.
 
+[Training configuration and benchmark evidence](vla-evidence.md)
+
 ## Failure mode: a loadable checkpoint can still be wrong
 
 An early 1,000-step training smoke test produced an adapter and separate action/proprioception components. The first manual assembly applied the adapter to a randomly initialized base instead of loading the pretrained VLM. The resulting rollouts were unusable; that was not a valid test of what the adapter had learned.
