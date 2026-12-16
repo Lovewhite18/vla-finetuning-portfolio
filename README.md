@@ -1,11 +1,11 @@
 # VLA fine-tuning and evaluation portfolio
 
-Two work samples in robot learning. The first documents a VLA-Adapter supervised fine-tuning and evaluation workflow. The second is a technical study note for OpenPI π0.5; it does **not** claim a completed π0.5 training run.
+Two work samples in robot learning. Both work samples document completed LoRA fine-tuning runs and recorded LIBERO-Spatial simulation evaluations. The runs are not a controlled comparison.
 
 | Sample | What it demonstrates |
 | --- | --- |
 | [VLA-Adapter / LIBERO-Spatial](vla-adapter.md) · [run evidence](vla-evidence.md) | LoRA checkpoint assembly, restart checks, and per-task evaluation auditing |
-| [OpenPI π0.5](pi05.md) | Dataset and normalization preflight, checkpoint verification, and evaluation design |
+| [OpenPI π0.5](pi05.md) | 30,000-step LoRA configuration, logged training loss, and both saved evaluation sequences |
 
 ## Run the small evaluation audit
 
