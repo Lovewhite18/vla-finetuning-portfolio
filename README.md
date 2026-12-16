@@ -4,7 +4,7 @@ Two work samples in robot learning. The first documents a VLA-Adapter supervised
 
 | Sample | What it demonstrates |
 | --- | --- |
-| [VLA-Adapter / LIBERO-Spatial](vla-adapter.md) | LoRA checkpoint assembly, restart checks, and per-task evaluation auditing |
+| [VLA-Adapter / LIBERO-Spatial](vla-adapter.md) · [run evidence](vla-evidence.md) | LoRA checkpoint assembly, restart checks, and per-task evaluation auditing |
 | [OpenPI π0.5](pi05.md) | Dataset and normalization preflight, checkpoint verification, and evaluation design |
 
 ## Run the small evaluation audit
